@@ -1,34 +1,53 @@
 # Hi, I'm Jannik! 👋
 
-💻 I'm currently diving into exciting small projects and sharpening my skills in Java.  
-✨ Fun fact: I named my Wi-Fi network "404 Network Not Found" just to confuse my neighbors. 
+Welcome to my GitHub! I'm a passionate developer, currently deep-diving into Java and working on exciting side projects that keep me learning and growing every day. Whether it's backend logic, front-end design, or experimenting with servers and deployment – I'm always building something.
+
+> 💡 *Fun fact:* I named my Wi-Fi "404 Network Not Found" just to confuse the neighbors.  
+> It’s working too well.
 
 ---
 
-## 🌐 Connect with me
+## 🚀 What I'm Working On
 
-[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)]([https://github.com](https://github.com/JuicyJannik)) 
-[![ProtonMail](https://img.shields.io/badge/ProtonMail-%238B89CC.svg?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:creeepz@proton.me)
+- 🔧 Building small but powerful tools in **Java** & **Node.js**
+- 🎨 Exploring modern frontend stacks with **TailwindCSS**, **TypeScript**, and **Vue/React**
+- 📦 Hosting and deploying projects with **NGINX**, **Docker** & custom VPS setups
+- 🧠 Always learning – currently diving deeper into **Spring Boot** and **database optimization**
 
 ---
 
-## 🛠 My Skills - Technologies I use
+## 🛠 My Tech Stack
 
+**Languages & Frameworks:**
+
+![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Tools & Technologies:**
+
 ![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![NGINX](https://img.shields.io/badge/NGINX-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+
+---
 
 ## 📊 GitHub Stats
 
 ![Jannik's GitHub stats](https://github-readme-stats.vercel.app/api?username=creepzcodes&show_icons=true&theme=dark&count_private=true)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=creepzcodes&layout=compact&langs_count=6&theme=dark)
 
+---
 
+## 🌐 Let's Connect
 
+[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/creepzcodes)  
+[![ProtonMail](https://img.shields.io/badge/ProtonMail-%238B89CC.svg?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:creeepz@proton.me)
+
+---
+
+_Thanks for stopping by – feel free to explore my repos or shoot me a message if you want to collaborate or chat tech!_
