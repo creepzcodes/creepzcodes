@@ -27,7 +27,7 @@
 
 ## 📝 Most Used Languages
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JuicyJannik&layout=compact&langs_count=6&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=creepzcodes&layout=compact&langs_count=6&theme=dark)
 
 
 
