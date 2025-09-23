@@ -2,6 +2,7 @@
 
 Welcome to my GitHub! I'm a passionate developer, currently deep-diving into Java and working on exciting side projects that keep me learning and growing every day. Whether it's backend logic, front-end design, or experimenting with servers and deployment – I'm always building something.
 
+> 💡 *Code is like humor. When you have to explain it, it’s bad.*  
 > 💡 *Fun fact:* I named my Wi-Fi "404 Network Not Found" just to confuse the neighbors.  
 > It’s working too well.
 
@@ -38,7 +39,7 @@ Welcome to my GitHub! I'm a passionate developer, currently deep-diving into Jav
 
 ## 📊 GitHub Stats
 
-![Jannik's GitHub stats](https://github-readme-stats.vercel.app/api?username=creepzcodes&show_icons=true&theme=dark&count_private=true)
+![Jannik's GitHub stats](https://github-readme-stats.vercel.app/api?username=creepzcodes&show_icons=true&theme=dark&count_private=true)  
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=creepzcodes&layout=compact&langs_count=6&theme=dark)
 
 ---
