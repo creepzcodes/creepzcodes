@@ -11,9 +11,9 @@ Welcome to my GitHub! I'm a passionate developer, currently deep-diving into Jav
 ## 🚀 What I'm Working On
 
 - 🔧 Building small but powerful tools in **Java** & **Node.js**
-- 🎨 Exploring modern frontend stacks with **TailwindCSS**, **TypeScript**, and **Vue/React**
+- 🎨 Exploring modern frontend stacks with **TailwindCSS**, **TypeScript**, and **Next.js**
 - 📦 Hosting and deploying projects with **NGINX**, **Docker** & custom VPS setups
-- 🧠 Always learning – currently diving deeper into **Spring Boot** and **database optimization**
+- 🧠 Always learning – currently diving deeper into **Java** and **database optimization**
 
 ---
 
