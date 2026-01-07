@@ -40,7 +40,7 @@ Welcome to my GitHub! I'm a passionate developer, currently deep-diving into Jav
 
 ---
 
-<img width="3160" height="2174" alt="image" src="https://github.com/user-attachments/assets/cba47ce6-ee62-460c-b64e-c225d8291d47" />
+[![LikeME](https://likeme.fedox.ovh/api/badge/creepzcodes)](https://likeme.fedox.ovh/u/creepzcodes)
 
 ---
 
