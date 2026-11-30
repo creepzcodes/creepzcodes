@@ -1,61 +1,123 @@
-# Hi, I'm Jannik! 👋
+ 
+<div align="center">
 
-Welcome to my GitHub! I'm a passionate developer, currently deep-diving into Java and working on exciting side projects that keep me learning and growing every day. Whether it's backend logic, front-end design, or experimenting with servers and deployment – I'm always building something.
+# CreepZ.
 
-> 💡 *Code is like humor. When you have to explain it, it’s bad.*  
-> 💡 *Fun fact:* I named my Wi-Fi "404 Network Not Found" just to confuse the neighbors.  
-> It’s working too well.
+### BUILDING DIGITAL EXPERIENCES.
 
----
+**Independent Developer · Software Enthusiast · Creator**
 
-## 🚀 What I'm Working On
+[![GitHub](https://img.shields.io/badge/GitHub-CreepZ-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/creepzcodes)
+[![Profile Views](https://komarev.com/ghpvc/?username=creepzcodes&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS)](https://github.com/creepzcodes)
 
-- 🔧 Building small but powerful tools in **Java** & **Node.js**
-- 🎨 Exploring modern frontend stacks with **TailwindCSS**, **TypeScript**, and **Next.js**
-- 📦 Hosting and deploying projects with **NGINX**, **Docker** & custom VPS setups
-- 🧠 Always learning – currently diving deeper into **Java** and **database optimization**
+</div>
 
 ---
 
-## 🛠 My Tech Stack
+## `01` — About Me
 
-**Languages & Frameworks:**
+Hi, I'm **Jannik**, also known as **CreepZ**.
 
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![YAML](https://img.shields.io/badge/YAML-%23CB171E.svg?style=for-the-badge&logo=yaml&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+I'm an independent developer passionate about building software, exploring new technologies and turning ideas into reality.
 
-**Tools & Technologies:**
+I enjoy working across different areas of software development — from backend systems and web applications to automation, server infrastructure and custom tools.
 
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![npm](https://img.shields.io/badge/npm-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![NGINX](https://img.shields.io/badge/NGINX-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+I believe in continuous learning, clean code and building things that actually matter.
+
+```ts
+const developer = {
+    name: "Jannik",
+    alias: "CreepZ",
+    focus: ["Web Development", "Backend", "Software Engineering"],
+    currentlyLearning: ["Java", "Database Optimization"],
+    mindset: "Build. Learn. Improve. Repeat."
+};
+```
+
+## `02` — What I Do
+
+- **Web Development** — Building modern applications with Next.js, TypeScript and Tailwind CSS.
+- **Backend Development** — Developing tools, APIs and server-side applications.
+- **Java Development** — Creating plugins, systems and custom software.
+- **Infrastructure** — Managing VPS environments, Docker containers and NGINX deployments.
+- **Experimentation** — Exploring ideas and turning them into functional projects.
+
+## `03` — Tech Stack
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-8B5CF6?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-8B5CF6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-8B5CF6?style=flat-square&logo=javascript&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-8B5CF6?style=flat-square&logo=lua&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-8B5CF6?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-8B5CF6?style=flat-square&logo=css3&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-8B5CF6?style=flat-square&logo=yaml&logoColor=white)
+
+**Frameworks & Libraries**
+
+![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=node.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Tools & Infrastructure**
+
+![Docker](https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-18181B?style=flat-square&logo=nginx&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=white)
+![npm](https://img.shields.io/badge/npm-18181B?style=flat-square&logo=npm&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-18181B?style=flat-square&logo=figma&logoColor=white)
+
+## `04` — Featured Projects
+
+A selection of things I've been building.
+
+| Project | Description |
+|:--|:--|
+| **Velora Network** | Minecraft-related projects and community resources. |
+| **Web Projects** | Modern web applications and digital experiences. |
+| **Custom Software** | Tools, plugins and automation solutions. |
+
+Explore my repositories to discover more of my work.
+
+## `05` — GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=creepzcodes&show_icons=true&hide_border=true&bg_color=09090B&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=creepzcodes&layout=compact&hide_border=true&bg_color=09090B&title_color=A78BFA&text_color=E5E7EB&langs_count=6" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=creepzcodes&hide_border=true&background=09090B&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=E5E7EB&dates=9CA3AF" />
+
+</div>
+
+## `06` — Connect
+
+Interested in my work, have an idea or want to collaborate?
+
+Let's connect.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/creepzcodes)
+[![Email](https://img.shields.io/badge/ProtonMail-8B5CF6?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:creeepz@proton.me)
+
+<br/>
+
+**CreepZ.**
+
+*Building digital experiences.*
+
+</div>
 
 ---
 
-[![LikeME](https://likeme.fedox.ovh/api/badge/creepzcodes)](https://likeme.fedox.ovh/u/creepzcodes)
+<div align="center">
 
----
+<sub>Designed with intention. Built with passion. Powered by curiosity.</sub>
 
-## 📊 GitHub Stats
-
-![Jannik's GitHub stats](https://github-readme-stats.vercel.app/api?username=creepzcodes&show_icons=true&theme=dark&count_private=true)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=creepzcodes&layout=compact&langs_count=6&theme=dark)
-
----
-
-## 🌐 Let's Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/creepzcodes)  
-[![ProtonMail](https://img.shields.io/badge/ProtonMail-%238B89CC.svg?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:creeepz@proton.me)
-
----
-
-_Thanks for stopping by – feel free to explore my repos or shoot me a message if you want to collaborate or chat tech!_
+</div>
